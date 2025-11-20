@@ -1,0 +1,9 @@
+python-telegram-bot==20.7
+yt-dlp==2024.12.1
+rapidfuzz==2.13.7
+matplotlib==3.7.2
+pillow==10.0.0
+openai==1.0.0
+telethon==1.33.0
+pytgcalls==0.5.30
+pydub==0.25.1
